@@ -1,66 +1,66 @@
 {
- "updated": "2026-12-09 21:46:03",
- "duration_s": 136.6,
+ "updated": "2026-12-09 22:54:45",
+ "duration_s": 121.0,
  "sources": {
   "手动补充": {
    "entries": 3,
-   "alive": 2,
-   "median_ms": 2094
+   "alive": 1,
+   "median_ms": 3050
   },
   "vbskycn/iptv": {
    "entries": 430,
-   "alive": 183,
-   "median_ms": 197
+   "alive": 169,
+   "median_ms": 175
   },
   "yanghanhanyingshi/iptv": {
    "entries": 2949,
    "alive": 56,
-   "median_ms": 234
+   "median_ms": 350
   },
   "best-fan/iptv-sources": {
    "entries": 477,
-   "alive": 7,
-   "median_ms": 88
+   "alive": 8,
+   "median_ms": 117
   },
   "zwc456baby/iptv_alive": {
    "entries": 30,
    "alive": 2,
-   "median_ms": 219
+   "median_ms": 199
   },
   "Supprise0901/TVBox_live": {
-   "entries": 1174,
-   "alive": 83,
-   "median_ms": 821
+   "entries": 1175,
+   "alive": 86,
+   "median_ms": 710
   },
   "zilong7728/Collect-IPTV": {
    "entries": 570,
-   "alive": 56,
-   "median_ms": 811
+   "alive": 47,
+   "median_ms": 744
   },
   "iptv-org/cn": {
    "entries": 519,
    "alive": 54,
-   "median_ms": 915
+   "median_ms": 793
   },
   "mavin521/syiptv": {
    "entries": 248,
-   "alive": 38,
-   "median_ms": 2970
+   "alive": 56,
+   "median_ms": 2648
   },
   "hdangezz/iptv-api": {
    "entries": 491,
-   "alive": 79,
-   "median_ms": 474
+   "alive": 84,
+   "median_ms": 404
   },
   "zwssina/yunduanyuan": {
    "entries": 574,
-   "alive": 15,
-   "median_ms": 783
+   "alive": 24,
+   "median_ms": 912
   },
   "istevenweb/Live": {
    "entries": 73,
-   "alive": 1,
-   "median_ms": 2788
+   "alive": 0,
+   "median_ms": 3896
   },
   "leimao2333/leimaotv-sources": {
    "entries": 0,
@@ -70,33 +70,33 @@
   },
   "simon-lzw/iptv-scraper": {
    "entries": 16970,
-   "alive": 1237,
-   "median_ms": 2970
+   "alive": 1175,
+   "median_ms": 2793
   }
  },
  "failed_sources": [
   "leimao2333/leimaotv-sources"
  ],
- "tested": 6483,
- "dead_skipped": 15066,
- "slow_removed": 1594,
+ "tested": 6404,
+ "dead_skipped": 15146,
+ "slow_removed": 1271,
  "max_ms": 3000,
  "rate_mode": true,
  "rate_kbps_min": 120,
  "rate_kbps_good": 250,
  "rate_budget": 1.5,
- "rate_measured": 1958,
- "rate_cached": 3328,
+ "rate_measured": 1818,
+ "rate_cached": 3132,
  "rate_ttl": 43200.0,
- "rate_bad_removed": 9,
- "http_switched": 327,
- "low_rate_channels": 1397,
- "median_kbps": 11.4,
+ "rate_bad_removed": 5,
+ "http_switched": 278,
+ "low_rate_channels": 1357,
+ "median_kbps": 10.3,
  "country_min": 30,
- "small_countries": 99,
- "raw_entries": 24602,
+ "small_countries": 100,
+ "raw_entries": 24603,
  "excluded": 94,
- "frozen_removed": 116,
+ "frozen_removed": 129,
  "frozen_urls": [
   {
    "name": "CCTV13",
@@ -360,7 +360,7 @@
   },
   {
    "name": "CCTV13新闻",
-   "url": "https://10.fast.hidns.vip/163189/cctv13/"
+   "url": "https://10.fast.hidns.vip/163189/cctv13/$LR•IPV4•29『线路1』"
   },
   {
    "name": "CCTV13新闻",
@@ -393,6 +393,10 @@
   {
    "name": "湖南卫视",
    "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8"
+  },
+  {
+   "name": "翡翠台",
+   "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476929.m3u8$LR•IPV4•29『线路1』"
   },
   {
    "name": "南京少儿",
@@ -468,11 +472,15 @@
   },
   {
    "name": "水浒传",
-   "url": "http://8.155.43.98:35455/huya/26355860"
+   "url": "http://222.186.39.21:35466/huya/26355860"
   },
   {
-   "name": "Historia HD (1080p)",
-   "url": "https://d1k3vzh2ivy22k.cloudfront.net/Historia1080.m3u8"
+   "name": "Eduvision (1080p)",
+   "url": "https://stmv3.voxtvhd.com.br/conex2/conex2/playlist.m3u8"
+  },
+  {
+   "name": "RSV Honduras (720p)",
+   "url": "https://stmv2.srvif.com/rsvhonduras/rsvhonduras/playlist.m3u8"
   },
   {
    "name": "Al Aoula Inter (1080p)",
@@ -487,84 +495,76 @@
    "url": "https://cdn010.panaccess.com/5677_streams/TVMODUM/index.m3u8"
   },
   {
-   "name": "Star Family (1080p)",
-   "url": "https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8"
-  },
-  {
-   "name": "EWTN Espana",
-   "url": "https://cdn3.wowza.com/1/SmVrQmZCUXZhVDgz/b3J3MFJv/hls/q6xkg9py/480/chunklist.m3u8"
-  },
-  {
-   "name": "ICTV Serialy",
-   "url": "http://cdnua05.hls.tv/624/hls/f62d71219200da4130d13b21d23fb23c/4896/stream.m3u8"
+   "name": "TVCOM Maceió (480p)",
+   "url": "https://srv5.zcast.com.br/tvcommaceio/tvcommaceio/playlist.m3u8"
   }
  ],
  "deep_check": false,
- "alive": 4423,
- "alive_raw": 6133,
- "discarded": 15416,
+ "alive": 4409,
+ "alive_raw": 5809,
+ "discarded": 15741,
  "deep_rejected": 0,
- "channels": 1782,
- "streams": 1888,
+ "channels": 1733,
+ "streams": 1829,
  "rules": {
-  "name-group": 522,
-  "name": 65,
-  "vod": 51,
+  "name-group": 533,
+  "name": 66,
+  "vod": 37,
   "host": 90,
-  "geo": 1073,
-  "renamed": 203,
-  "renamed_merged": 19
+  "geo": 1025,
+  "renamed": 187,
+  "renamed_merged": 18
  },
  "groups": {
-  "香港": 14,
-  "央视": 44,
-  "卫视": 46,
-  "吉林": 43,
+  "香港": 13,
+  "央视": 47,
+  "卫视": 45,
+  "吉林": 44,
   "内蒙古": 4,
-  "江苏": 33,
-  "轮播点播": 51,
-  "广西": 6,
-  "黑龙江": 13,
-  "浙江": 51,
-  "广东": 14,
+  "江苏": 35,
+  "轮播点播": 37,
+  "广西": 7,
+  "黑龙江": 14,
+  "浙江": 53,
+  "广东": 16,
   "四川": 25,
   "少儿": 15,
   "重庆": 8,
-  "山西": 7,
+  "山西": 8,
   "福建": 7,
-  "河北": 18,
+  "河北": 20,
   "新疆": 8,
-  "甘肃": 8,
-  "安徽": 9,
+  "甘肃": 7,
+  "安徽": 8,
   "河南": 13,
-  "国内其他": 8,
-  "湖北": 6,
+  "国内其他": 17,
+  "湖北": 7,
   "体育": 17,
-  "辽宁": 11,
+  "辽宁": 13,
   "数字付费": 7,
   "上海": 5,
-  "陕西": 7,
+  "陕西": 8,
   "海南": 6,
-  "山东": 9,
+  "山东": 8,
   "其他": 3,
   "北京": 4,
-  "台湾": 12,
-  "俄罗斯": 53,
-  "湖南": 14,
-  "境外其他": 778,
-  "美国": 128,
-  "印度": 33,
-  "全国频道": 1,
+  "台湾": 10,
+  "俄罗斯": 51,
+  "湖南": 15,
+  "美国": 120,
+  "印度": 35,
+  "全国频道": 2,
   "云南": 1,
   "西藏": 2,
-  "贵州": 4,
-  "天津": 1,
-  "多米尼加": 48,
-  "西班牙": 31,
-  "乌克兰": 31,
-  "伊朗": 35,
-  "荷兰": 31,
-  "意大利": 59
+  "境外其他": 716,
+  "贵州": 5,
+  "天津": 2,
+  "多米尼加": 52,
+  "阿根廷": 30,
+  "伊朗": 34,
+  "荷兰": 39,
+  "意大利": 52,
+  "西班牙": 38
  },
- "median_ms": 1638
+ "median_ms": 1472
 }
