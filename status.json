@@ -1,66 +1,66 @@
 {
- "updated": "2026-12-09 17:08:48",
- "duration_s": 208.1,
+ "updated": "2026-12-09 18:17:38",
+ "duration_s": 251.1,
  "sources": {
   "手动补充": {
    "entries": 3,
-   "alive": 2,
-   "median_ms": 2201
+   "alive": 1,
+   "median_ms": 4349
   },
   "vbskycn/iptv": {
    "entries": 438,
-   "alive": 201,
-   "median_ms": 253
+   "alive": 184,
+   "median_ms": 256
   },
   "yanghanhanyingshi/iptv": {
    "entries": 2949,
-   "alive": 58,
-   "median_ms": 476
+   "alive": 55,
+   "median_ms": 428
   },
   "best-fan/iptv-sources": {
    "entries": 477,
    "alive": 6,
-   "median_ms": 91
+   "median_ms": 134
   },
   "zwc456baby/iptv_alive": {
    "entries": 30,
-   "alive": 3,
-   "median_ms": 81
+   "alive": 2,
+   "median_ms": 59
   },
   "Supprise0901/TVBox_live": {
-   "entries": 1175,
-   "alive": 99,
-   "median_ms": 441
+   "entries": 1176,
+   "alive": 100,
+   "median_ms": 421
   },
   "zilong7728/Collect-IPTV": {
    "entries": 570,
-   "alive": 51,
-   "median_ms": 936
+   "alive": 54,
+   "median_ms": 515
   },
   "iptv-org/cn": {
    "entries": 519,
-   "alive": 56,
-   "median_ms": 430
+   "alive": 53,
+   "median_ms": 448
   },
   "mavin521/syiptv": {
    "entries": 248,
-   "alive": 47,
-   "median_ms": 3013
+   "alive": 80,
+   "median_ms": 2536
   },
   "hdangezz/iptv-api": {
    "entries": 491,
-   "alive": 83,
-   "median_ms": 711
+   "alive": 98,
+   "median_ms": 312
   },
   "zwssina/yunduanyuan": {
    "entries": 574,
    "alive": 19,
-   "median_ms": 1814
+   "median_ms": 784
   },
   "istevenweb/Live": {
    "entries": 73,
    "alive": 3,
-   "median_ms": 4466
+   "median_ms": 1354
   },
   "leimao2333/leimaotv-sources": {
    "entries": 0,
@@ -70,33 +70,33 @@
   },
   "simon-lzw/iptv-scraper": {
    "entries": 16970,
-   "alive": 1571,
-   "median_ms": 3027
+   "alive": 1954,
+   "median_ms": 2373
   }
  },
  "failed_sources": [
   "leimao2333/leimaotv-sources"
  ],
- "tested": 8582,
- "dead_skipped": 12968,
- "slow_removed": 2339,
+ "tested": 8538,
+ "dead_skipped": 13013,
+ "slow_removed": 1447,
  "max_ms": 3000,
  "rate_mode": true,
  "rate_kbps_min": 120,
  "rate_kbps_good": 250,
  "rate_budget": 1.5,
- "rate_measured": 2569,
- "rate_cached": 4181,
+ "rate_measured": 2482,
+ "rate_cached": 3646,
  "rate_ttl": 43200.0,
- "rate_bad_removed": 2,
- "http_switched": 536,
- "low_rate_channels": 1641,
- "median_kbps": 13.1,
+ "rate_bad_removed": 9,
+ "http_switched": 512,
+ "low_rate_channels": 2015,
+ "median_kbps": 3.2,
  "country_min": 30,
- "small_countries": 93,
- "raw_entries": 24611,
+ "small_countries": 97,
+ "raw_entries": 24612,
  "excluded": 94,
- "frozen_removed": 170,
+ "frozen_removed": 155,
  "frozen_urls": [
   {
    "name": "CCTV13",
@@ -368,6 +368,10 @@
   },
   {
    "name": "CCTV13新闻",
+   "url": "https://10.fast.hidns.vip/163189/cctv13/"
+  },
+  {
+   "name": "CCTV13新闻",
    "url": "http://120.40.39.246:352/newlive/live/hls/14/live.m3u8"
   },
   {
@@ -403,6 +407,22 @@
    "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8"
   },
   {
+   "name": "翡翠台",
+   "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476929.m3u8$LR•IPV4•29『线路1』"
+  },
+  {
+   "name": "翡翠台",
+   "url": "https://hrtv.118138.xyz/hr/6buE6YeR57-h57-g5Y-w.m3u8"
+  },
+  {
+   "name": "凤凰卫视",
+   "url": "http://xiangxiws.vip:6777/qlw.php?key=qq%E7%BE%A4746405779&id=fhzw"
+  },
+  {
+   "name": "凤凰卫视",
+   "url": "http://xiangxiws.vip:6777/qlw.php?key=qq%E7%BE%A4746405779&id=fhzx"
+  },
+  {
    "name": "南京少儿",
    "url": "http://nklive.nbs.cn/hls/e0981f3f-1a20-4a59-b8d1-17feb83a4610/index.m3u8"
   },
@@ -423,14 +443,6 @@
    "url": "http://jsmov2.a.yximgs.com/bs3/video-hls/5203346449046555193_hlsb.m3u8"
   },
   {
-   "name": "华视HD",
-   "url": "https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV12.m3u8"
-  },
-  {
-   "name": "寰宇新闻台",
-   "url": "https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV02.m3u8"
-  },
-  {
    "name": "1987年春晚",
    "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5195746663405928031_hlsb.m3u8"
   },
@@ -441,6 +453,10 @@
   {
    "name": "1989年春晚",
    "url": "https://txmov2.a.kwimgs.com/bs3/video-hls/5194620763762726260_hlsb.m3u8"
+  },
+  {
+   "name": "2025年春晚 4K",
+   "url": "https://svip.high24-playback.com/20250129/17159_7bca93c4/2000k/hls/mixed.m3u8"
   },
   {
    "name": "倩女幽魂妖魔道",
@@ -481,94 +497,82 @@
   {
    "name": "余杭综合",
    "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8?cWlkPSZzPTg3OWMwYmMyZDMzYTFhZGY3NDQxMjgyYTg1MmUzNTY0JmVzPTE3MDY2Nzc4NzMmdXVpZD0yMjdiY2MzNGNiNGY0MThlYjRiY2IxYzcwNmZjODNkMS02NzQ3NDY2NyZ2PTImYXM9MCZjZG5leF9pZD10eF9waG9uZV9saXZl"
-  },
-  {
-   "name": "RSV Honduras (720p)",
-   "url": "https://stmv2.srvif.com/rsvhonduras/rsvhonduras/playlist.m3u8"
-  },
-  {
-   "name": "Kaifa TV (576p)",
-   "url": "http://82.212.74.2:8000/live/7311.m3u8"
-  },
-  {
-   "name": "Puringla TV",
-   "url": "https://stmv2.srvif.com/puringla/puringla/playlist.m3u8"
-  },
-  {
-   "name": "Valle Nuevo TV",
-   "url": "https://stmv6.voxtvhd.com.br/vallenuevotv/vallenuevotv/playlist.m3u8"
   }
  ],
  "deep_check": false,
- "alive": 5321,
- "alive_raw": 7830,
- "discarded": 13720,
+ "alive": 5555,
+ "alive_raw": 7157,
+ "discarded": 14394,
  "deep_rejected": 0,
- "channels": 2163,
- "streams": 2278,
+ "channels": 2568,
+ "streams": 2690,
  "rules": {
-  "name-group": 626,
-  "name": 68,
-  "vod": 86,
+  "name-group": 723,
+  "name": 66,
+  "vod": 72,
   "host": 86,
-  "geo": 1314,
-  "renamed": 230,
-  "renamed_merged": 17
+  "geo": 1656,
+  "renamed": 304,
+  "renamed_merged": 35
  },
  "groups": {
-  "香港": 15,
-  "央视": 57,
-  "卫视": 47,
-  "吉林": 42,
+  "香港": 13,
+  "央视": 47,
+  "卫视": 48,
+  "吉林": 45,
   "内蒙古": 4,
-  "江苏": 40,
-  "轮播点播": 86,
+  "江苏": 42,
+  "轮播点播": 72,
   "广西": 7,
   "黑龙江": 13,
-  "浙江": 49,
-  "广东": 17,
-  "少儿": 16,
-  "重庆": 7,
+  "浙江": 54,
+  "广东": 16,
+  "少儿": 14,
+  "重庆": 8,
   "山西": 7,
-  "四川": 22,
-  "福建": 7,
-  "河北": 18,
+  "四川": 24,
+  "福建": 8,
+  "河北": 22,
   "新疆": 9,
-  "甘肃": 6,
-  "安徽": 10,
-  "河南": 12,
-  "国内其他": 13,
+  "甘肃": 8,
+  "安徽": 14,
+  "河南": 10,
+  "国内其他": 17,
   "湖北": 7,
-  "体育": 17,
-  "辽宁": 11,
-  "数字付费": 8,
+  "体育": 19,
+  "辽宁": 13,
+  "数字付费": 7,
   "上海": 6,
-  "陕西": 6,
+  "陕西": 7,
   "海南": 6,
-  "山东": 9,
+  "山东": 12,
   "其他": 2,
-  "北京": 6,
+  "北京": 7,
   "台湾": 12,
-  "湖南": 17,
-  "俄罗斯": 58,
-  "境外其他": 845,
+  "湖南": 14,
+  "俄罗斯": 77,
+  "美国": 216,
+  "境外其他": 906,
+  "印度": 93,
   "全国频道": 1,
   "云南": 1,
-  "美国": 167,
   "西藏": 2,
-  "加拿大": 41,
+  "土耳其": 42,
+  "加拿大": 47,
+  "德国": 57,
   "贵州": 5,
-  "天津": 3,
-  "多米尼加": 56,
-  "德国": 47,
-  "阿根廷": 42,
-  "印度": 48,
-  "伊朗": 32,
-  "法国": 30,
-  "意大利": 58,
-  "荷兰": 37,
-  "土耳其": 35,
-  "西班牙": 44
+  "天津": 1,
+  "法国": 39,
+  "多米尼加": 69,
+  "阿根廷": 47,
+  "罗马尼亚": 31,
+  "伊朗": 53,
+  "意大利": 57,
+  "荷兰": 50,
+  "墨西哥": 40,
+  "哥伦比亚": 32,
+  "西班牙": 56,
+  "乌克兰": 32
  },
- "median_ms": 1737
+ "median_ms": 1659
 }
