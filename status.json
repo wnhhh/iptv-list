@@ -1,229 +1,195 @@
 {
- "updated": "2026-12-12 22:14:11",
- "duration_s": 949.2,
+ "updated": "2026-12-12 23:14:09",
+ "duration_s": 947.4,
  "sources": {
   "手动补充": {
    "entries": 3,
    "alive": 0,
-   "median_ms": 4193
+   "median_ms": 4425
   },
   "vbskycn/iptv": {
    "entries": 394,
-   "alive": 192,
-   "median_ms": 326
+   "alive": 188,
+   "median_ms": 254
   },
   "yanghanhanyingshi/iptv": {
    "entries": 3080,
-   "alive": 54,
-   "median_ms": 397
+   "alive": 50,
+   "median_ms": 374
   },
   "best-fan/iptv-sources": {
    "entries": 596,
-   "alive": 10,
-   "median_ms": 96
+   "alive": 11,
+   "median_ms": 156
   },
   "zwc456baby/iptv_alive": {
    "entries": 30,
    "alive": 5,
-   "median_ms": 112
+   "median_ms": 99
   },
   "Supprise0901/TVBox_live": {
-   "entries": 1173,
-   "alive": 87,
-   "median_ms": 987
+   "entries": 1174,
+   "alive": 97,
+   "median_ms": 799
   },
   "zilong7728/Collect-IPTV": {
    "entries": 551,
    "alive": 2,
-   "median_ms": 1877
+   "median_ms": 1831
   },
   "iptv-org/cn": {
    "entries": 519,
    "alive": 45,
-   "median_ms": 349
+   "median_ms": 1643
   },
   "mavin521/syiptv": {
    "entries": 250,
-   "alive": 16,
-   "median_ms": 3073
+   "alive": 23,
+   "median_ms": 3246
   },
   "hdangezz/iptv-api": {
    "entries": 555,
-   "alive": 62,
-   "median_ms": 249
+   "alive": 57,
+   "median_ms": 645
   },
   "zwssina/yunduanyuan": {
    "entries": 574,
-   "alive": 13,
-   "median_ms": 851
+   "alive": 6,
+   "median_ms": 2089
   },
   "simon-lzw/iptv-scraper": {
    "entries": 16970,
-   "alive": 63,
-   "median_ms": 3042
+   "alive": 52,
+   "median_ms": 3236
   },
   "suxuang/myIPTV": {
    "entries": 1172,
-   "alive": 32,
-   "median_ms": 1042
+   "alive": 22,
+   "median_ms": 2251
   },
   "hujingguang/ChinaIPTV": {
    "entries": 405,
-   "alive": 31,
-   "median_ms": 237
+   "alive": 27,
+   "median_ms": 144
   },
   "Guovin/iptv-api": {
    "entries": 1561,
-   "alive": 17,
-   "median_ms": 929
+   "alive": 10,
+   "median_ms": 1418
   }
  },
  "failed_sources": [],
- "tested": 7940,
- "dead_skipped": 14850,
- "slow_removed": 2598,
+ "tested": 8880,
+ "dead_skipped": 13911,
+ "slow_removed": 2744,
  "max_ms": 3000,
  "rate_mode": true,
  "rate_kbps_min": 120,
  "rate_kbps_good": 250,
  "rate_budget": 1.5,
- "rate_measured": 2792,
- "rate_skipped": 395,
+ "rate_measured": 2806,
+ "rate_skipped": 276,
  "rate_rescue": 1600,
- "rate_rescue_fixed": 55,
- "rate_cached": 2955,
+ "rate_rescue_fixed": 32,
+ "rate_cached": 4157,
  "rate_ttl": 43200.0,
- "rate_bad_removed": 10,
- "http_switched": 545,
- "low_rate_channels": 56,
+ "rate_bad_removed": 22,
+ "http_switched": 523,
+ "low_rate_channels": 45,
  "low_dropped": 0,
  "low_dropped_zero": 0,
- "final_dead": 1983,
- "final_swap": 24,
+ "final_dead": 1765,
+ "final_swap": 14,
+ "video_dropped": 9,
+ "video_audio_lines": 24,
  "low_dropped_slow": 0,
  "rate_keep_min": 60,
- "median_kbps": 699.4,
+ "median_kbps": 750.9,
  "country_min": 30,
- "small_countries": 19,
- "raw_entries": 27929,
+ "small_countries": 18,
+ "raw_entries": 27930,
  "excluded": 96,
- "frozen_removed": 59,
+ "frozen_removed": 47,
  "frozen_urls": [
   {
-   "name": "长白朝语",
-   "url": "http://hplayer1.juyun.tv:80/camera/11344136.m3u8"
+   "name": "浙江钱江频道",
+   "url": "http://ali-m-l.cztv.com/channels/lantian/channel02/1080p.m3u8"
   },
   {
-   "name": "东方卫视",
-   "url": "https://66-b41.pages.dev/play?id=dfws"
+   "name": "凤凰香港",
+   "url": "https://epg.pw/stream/5f16dc7fc8aaaed3205516c63e4a8c24bca9dbba1181684244729cf574505b0e.m3u8"
   },
   {
-   "name": "沈腾电影",
-   "url": "https://live.metshop.top/huya/11601968"
-  },
-  {
-   "name": "寰宇新闻台",
-   "url": "https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV02.m3u8"
-  },
-  {
-   "name": "民视新闻HD",
-   "url": "https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV17.m3u8"
-  },
-  {
-   "name": "CTi News",
-   "url": "https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV28.m3u8"
-  },
-  {
-   "name": "ET Mall 60",
-   "url": "https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV18.m3u8"
-  },
-  {
-   "name": "JP1",
-   "url": "https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV15.m3u8"
-  },
-  {
-   "name": "信大",
-   "url": "https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV07.m3u8"
-  },
-  {
-   "name": "Fox News",
-   "url": "https://fox-foxnewsnow-samsungus.amagi.tv/playlist.m3u8"
-  },
-  {
-   "name": "水浒传",
-   "url": "http://8.155.43.98:35455/huya/26355860"
-  },
-  {
-   "name": "Belros Ⓢ",
-   "url": "https://live2.mediacdn.ru/sr1/tro/playlist.m3u8"
-  },
-  {
-   "name": "Pamir TV (1080p) [Not 24/7]",
-   "url": "http://live.stream.cdn.pamirtv.com/ptv/d0dbe915091d400bd8ee7f27f0791303.sdp/index.m3u8"
+   "name": "安多卫视",
+   "url": "http://play.kankanlive.com/live/1711956137852982.m3u8"
   },
   {
    "name": "Access Humboldt (1080p)",
    "url": "https://rtmp-live-ingest-ap-northeast-2-universe-dacast-com.akamaized.net/transmuxv1/streams/f08fcd45-1d04-9a8c-39ca-f56091820e5c.m3u8"
   },
   {
-   "name": "ABN Bible Movies (720p)",
-   "url": "https://mediaserver.abnvideos.com/streams/abnbiblemovies.m3u8"
+   "name": "Kaifa TV (576p)",
+   "url": "http://82.212.74.2:8000/live/7311.m3u8"
   },
   {
-   "name": "Vevo R&B (1080p)",
-   "url": "https://d1hf773q57zx9s.cloudfront.net/Vevo_R_B.m3u8"
+   "name": "Nickelodeon",
+   "url": "https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php"
+  },
+  {
+   "name": "Tweede Kamer: Plenaire zaal (1080p) [Not 24/7]",
+   "url": "https://livestreaming.b67buv2.tweedekamer.nl/live/plenairezaal/index.m3u8?hd=1&keyframes=1&subtitles=live"
+  },
+  {
+   "name": "ABN Bible Movies (720p)",
+   "url": "https://mediaserver.abnvideos.com/streams/abnbiblemovies.m3u8"
   },
   {
    "name": "30A Lionel Nation TV",
    "url": "https://30a-tv.com/ln.m3u8"
   },
   {
-   "name": "Mision ELTV (720p)",
-   "url": "https://rd.tvabierta.net/live/misioneltv.m3u8"
-  },
-  {
    "name": "ICTV Serialy",
    "url": "http://cdnua05.hls.tv/624/hls/f62d71219200da4130d13b21d23fb23c/4896/stream.m3u8"
-  },
-  {
-   "name": "Суспільне Житомир Ⓢ",
-   "url": "http://cdnua05.hls.tv/647/hls/f62d71219200da4130d13b21d23fb23c/4787/stream.m3u8"
   },
   {
    "name": "Суспільне Тернопіль",
    "url": "http://cdnua05.hls.tv/647/hls/f62d71219200da4130d13b21d23fb23c/4789/stream.m3u8"
   },
   {
-   "name": "Telestar1",
-   "url": "https://dvb.tennet.ro/mobile_tv/telestar.m3u8"
+   "name": "Location Location Location (1080p)",
+   "url": "https://d30q6vjmdwhh1y.cloudfront.net/LocationLocationLocation_GB.m3u8"
   },
   {
-   "name": "上海第一财经",
-   "url": "https://iptv.catvod.com/live.php?id=%E4%B8%8A%E6%B5%B7%E7%AC%AC%E4%B8%80%E8%B4%A2%E7%BB%8F&line=1"
+   "name": "TED (1080p)",
+   "url": "https://d1b16tvvxk3tnu.cloudfront.net/TED.m3u8"
   },
   {
-   "name": "我不是药神",
-   "url": "https://vip.ffzy-play1.com/20221018/478_c3afed66/index.m3u8"
+   "name": "江苏影视",
+   "url": "https://iptv.catvod.com/live.php?id=%E6%B1%9F%E8%8B%8F%E5%BD%B1%E8%A7%86%E9%A2%91%E9%81%93&line=1"
+  },
+  {
+   "name": "镇江新闻综合",
+   "url": "https://iptv.catvod.com/live.php?id=%E9%95%87%E6%B1%9F%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88"
+  },
+  {
+   "name": "烟台公共频道",
+   "url": "http://live.yantaitv.cn/live/e50f104a4ffe4a41b2217cbda534146f/d86092e69df94668b33390278b061700-1.m3u8"
   },
   {
    "name": "人与自然",
    "url": "http://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/1425e1d505654cb48ba82b807b221193/1200.m3u8"
   },
   {
-   "name": "东南卫视",
-   "url": "https://iptv.catvod.com/live.php?id=%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86&line=1"
-  },
-  {
-   "name": "东方卫视",
-   "url": "https://iptv.catvod.com/live.php?id=%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86&line=2"
+   "name": "NewTV动作电影",
+   "url": "https://iptv.catvod.com/live.php?id=NewTV%E5%8A%A8%E4%BD%9C%E7%94%B5%E5%BD%B1"
   },
   {
    "name": "云南卫视",
    "url": "https://iptv.catvod.com/live.php?id=%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86&line=3"
   },
   {
-   "name": "内蒙古卫视",
-   "url": "https://iptv.catvod.com/live.php?id=%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86&line=1"
+   "name": "云南卫视",
+   "url": "https://iptv.catvod.com/live.php?id=%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86&line=1"
   },
   {
    "name": "北京卫视",
@@ -231,87 +197,71 @@
   },
   {
    "name": "四川卫视",
-   "url": "https://iptv.catvod.com/live.php?id=%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86&line=3"
-  },
-  {
-   "name": "四川卫视",
    "url": "https://iptv.catvod.com/live.php?id=%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86&line=2"
   },
   {
    "name": "安徽卫视",
-   "url": "https://iptv.catvod.com/live.php?id=%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86&line=2"
+   "url": "https://iptv.catvod.com/live.php?id=%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86"
+  },
+  {
+   "name": "山东卫视",
+   "url": "https://iptv.catvod.com/live.php?id=%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86&line=2"
   },
   {
    "name": "山东卫视",
    "url": "https://iptv.catvod.com/live.php?id=%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86&line=1"
   },
   {
-   "name": "山东卫视",
-   "url": "https://iptv.catvod.com/live.php?id=%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86&line=5"
+   "name": "广西卫视",
+   "url": "https://iptv.catvod.com/live.php?id=%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86&line=1"
+  },
+  {
+   "name": "江苏卫视",
+   "url": "https://iptv.catvod.com/live.php?id=%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86&line=7"
+  },
+  {
+   "name": "江西卫视",
+   "url": "https://iptv.catvod.com/live.php?id=%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86&line=2"
+  },
+  {
+   "name": "河北卫视",
+   "url": "https://iptv.catvod.com/live.php?id=%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86&line=5"
   },
   {
    "name": "河北卫视",
    "url": "https://iptv.catvod.com/live.php?id=%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86&line=2"
   },
   {
-   "name": "浙江卫视",
-   "url": "https://iptv.catvod.com/live.php?id=%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86&line=2"
-  },
-  {
-   "name": "深圳卫视",
-   "url": "https://iptv.catvod.com/live.php?id=%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86&line=3"
-  },
-  {
    "name": "湖北卫视",
    "url": "https://iptv.catvod.com/live.php?id=%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86&line=3"
   },
   {
-   "name": "湖南卫视",
-   "url": "https://iptv.catvod.com/live.php?id=%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86"
-  },
-  {
-   "name": "贵州卫视",
-   "url": "https://iptv.catvod.com/live.php?id=%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86&line=1"
-  },
-  {
-   "name": "辽宁卫视",
-   "url": "https://iptv.catvod.com/live.php?id=%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86&line=2"
-  },
-  {
-   "name": "辽宁卫视",
-   "url": "https://iptv.catvod.com/live.php?id=%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86"
-  },
-  {
-   "name": "辽宁卫视",
-   "url": "https://iptv.catvod.com/live.php?id=%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86&line=1"
+   "name": "青海卫视",
+   "url": "https://iptv.catvod.com/live.php?id=%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86&line=3"
   },
   {
    "name": "青海卫视",
-   "url": "https://iptv.catvod.com/live.php?id=%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86&line=1"
+   "url": "https://iptv.catvod.com/live.php?id=%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86&line=2"
   },
   {
    "name": "黑龙江卫视",
-   "url": "https://iptv.catvod.com/live.php?id=%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86&line=1"
-  },
-  {
-   "name": "CCTV-1",
-   "url": "https://iptv.catvod.com/live.php?id=CCTV1&line=16"
-  },
-  {
-   "name": "CCTV-10",
-   "url": "https://iptv.catvod.com/live.php?id=CCTV10&line=2"
+   "url": "https://iptv.catvod.com/live.php?id=%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86&line=2"
   },
   {
    "name": "CCTV-10",
    "url": "https://iptv.catvod.com/live.php?id=CCTV10&line=6"
   },
   {
-   "name": "CCTV-11",
-   "url": "https://iptv.catvod.com/live.php?id=CCTV11&line=3"
+   "name": "CCTV-12",
+   "url": "https://iptv.catvod.com/live.php?id=CCTV12&line=5"
   },
   {
    "name": "CCTV-13",
    "url": "https://iptv.catvod.com/live.php?id=CCTV13&line=7"
+  },
+  {
+   "name": "CCTV-14",
+   "url": "https://iptv.catvod.com/live.php?id=CCTV14&line=4"
   },
   {
    "name": "CCTV-17",
@@ -319,90 +269,94 @@
   },
   {
    "name": "CCTV-2",
-   "url": "https://iptv.catvod.com/live.php?id=CCTV2&line=5"
-  },
-  {
-   "name": "CCTV-2",
-   "url": "https://iptv.catvod.com/live.php?id=CCTV2&line=3"
+   "url": "https://iptv.catvod.com/live.php?id=CCTV2&line=4"
   },
   {
    "name": "CCTV-5",
    "url": "https://iptv.catvod.com/live.php?id=CCTV5&line=8"
   },
   {
-   "name": "CCTV-5",
-   "url": "https://iptv.catvod.com/live.php?id=CCTV5&line=10"
-  },
-  {
-   "name": "CCTV-6",
-   "url": "https://iptv.catvod.com/live.php?id=CCTV6&line=13"
-  },
-  {
    "name": "CCTV-7",
    "url": "https://iptv.catvod.com/live.php?id=CCTV7&line=9"
   },
   {
+   "name": "CCTV-8",
+   "url": "https://iptv.catvod.com/live.php?id=CCTV8&line=4"
+  },
+  {
+   "name": "CETV-1",
+   "url": "https://iptv.catvod.com/live.php?id=CETV1&line=1"
+  },
+  {
    "name": "纬来体育",
    "url": "https://epg.pw/stream/ab6df63b64d0cc44a1f4f029ed847a26fa54a7aebd455578fb05a63f02c22f4b.m3u8"
+  },
+  {
+   "name": "纬来体育",
+   "url": "https://epg.pw/stream/4f18dfe0593db5c686eb64ae8edaf2a9202d4d46bdc9bbde2cee27708e12ea01.m3u8"
+  },
+  {
+   "name": "东森洋片",
+   "url": "https://live.catvod.com/live.php?id=ettvwestern"
   }
  ],
  "deep_check": false,
- "alive": 4963,
- "alive_raw": 7620,
- "discarded": 15170,
+ "alive": 4853,
+ "alive_raw": 7644,
+ "discarded": 15147,
  "deep_rejected": 0,
- "channels": 551,
- "streams": 793,
+ "channels": 515,
+ "streams": 732,
  "rules": {
   "rate_rescue": 1600,
-  "rate_rescue_fixed": 55,
-  "name-group": 678,
-  "name": 67,
-  "host": 115,
-  "vod": 76,
-  "geo": 1635,
-  "renamed": 309,
-  "renamed_merged": 37
+  "rate_rescue_fixed": 32,
+  "name-group": 628,
+  "name": 64,
+  "host": 110,
+  "vod": 59,
+  "geo": 1456,
+  "renamed": 252,
+  "renamed_merged": 28
  },
  "groups": {
-  "辽宁": 7,
-  "体育": 14,
+  "浙江": 72,
   "央视": 44,
-  "卫视": 47,
-  "浙江": 74,
   "少儿": 10,
-  "内蒙古": 6,
-  "江苏": 29,
+  "江苏": 33,
+  "安徽": 7,
+  "辽宁": 7,
+  "体育": 15,
+  "河北": 15,
+  "卫视": 46,
   "吉林": 40,
-  "轮播点播": 65,
+  "轮播点播": 49,
   "数字付费": 5,
-  "上海": 5,
-  "河北": 11,
-  "云南": 7,
-  "安徽": 4,
-  "广西": 2,
-  "福建": 8,
-  "贵州": 1,
-  "河南": 13,
-  "陕西": 5,
-  "北京": 2,
-  "甘肃": 4,
-  "海南": 5,
-  "境外其他": 48,
-  "广东": 10,
-  "山东": 10,
+  "上海": 4,
+  "云南": 6,
+  "河南": 15,
+  "湖北": 5,
   "黑龙江": 6,
+  "福建": 6,
+  "贵州": 1,
+  "境外其他": 37,
+  "内蒙古": 7,
+  "陕西": 5,
+  "海南": 4,
+  "广东": 11,
+  "山东": 7,
+  "四川": 18,
   "全国频道": 2,
-  "国内其他": 10,
-  "四川": 20,
-  "湖北": 6,
-  "新疆": 4,
-  "香港": 9,
+  "香港": 7,
+  "北京": 1,
   "台湾": 3,
-  "重庆": 6,
+  "新疆": 5,
+  "国内其他": 5,
+  "甘肃": 2,
+  "重庆": 3,
   "山西": 6,
+  "广西": 3,
   "湖南": 1,
   "西藏": 2
  },
- "median_ms": 349
+ "median_ms": 415
 }
