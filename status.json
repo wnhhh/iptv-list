@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14 21:03:26",
- "duration_s": 1051.8,
+ "updated": "2026-12-14 22:14:41",
+ "duration_s": 800.6,
  "sources": {
   "手动补充": {
    "entries": 3,
@@ -9,104 +9,104 @@
   },
   "vbskycn/iptv": {
    "entries": 435,
-   "alive": 215,
-   "median_ms": 205
+   "alive": 229,
+   "median_ms": 217
   },
   "yanghanhanyingshi/iptv": {
    "entries": 1774,
-   "alive": 45,
-   "median_ms": 779
+   "alive": 50,
+   "median_ms": 758
   },
   "best-fan/iptv-sources": {
    "entries": 501,
-   "alive": 12,
-   "median_ms": 110
+   "alive": 11,
+   "median_ms": 107
   },
   "zwc456baby/iptv_alive": {
    "entries": 30,
    "alive": 5,
-   "median_ms": 119
+   "median_ms": 97
   },
   "Supprise0901/TVBox_live": {
    "entries": 1143,
-   "alive": 98,
-   "median_ms": 632
+   "alive": 107,
+   "median_ms": 396
   },
   "zilong7728/Collect-IPTV": {
    "entries": 543,
-   "alive": 4,
-   "median_ms": 536
+   "alive": 6,
+   "median_ms": 1122
   },
   "iptv-org/cn": {
    "entries": 519,
-   "alive": 42,
-   "median_ms": 623
+   "alive": 47,
+   "median_ms": 582
   },
   "mavin521/syiptv": {
    "entries": 266,
-   "alive": 9,
-   "median_ms": 3067
+   "alive": 18,
+   "median_ms": 2684
   },
   "hdangezz/iptv-api": {
    "entries": 547,
-   "alive": 61,
-   "median_ms": 242
+   "alive": 67,
+   "median_ms": 271
   },
   "zwssina/yunduanyuan": {
    "entries": 574,
-   "alive": 14,
-   "median_ms": 1812
+   "alive": 16,
+   "median_ms": 1459
   },
   "simon-lzw/iptv-scraper": {
    "entries": 16970,
-   "alive": 48,
-   "median_ms": 2752
+   "alive": 1009,
+   "median_ms": 2960
   },
   "suxuang/myIPTV": {
    "entries": 1172,
-   "alive": 40,
-   "median_ms": 1863
+   "alive": 47,
+   "median_ms": 1868
   },
   "hujingguang/ChinaIPTV": {
    "entries": 405,
-   "alive": 26,
-   "median_ms": 313
+   "alive": 31,
+   "median_ms": 346
   },
   "Guovin/iptv-api": {
    "entries": 1561,
-   "alive": 16,
-   "median_ms": 1035
+   "alive": 22,
+   "median_ms": 1161
   }
  },
  "failed_sources": [],
- "tested": 8137,
- "dead_skipped": 13471,
- "slow_removed": 2180,
+ "tested": 7353,
+ "dead_skipped": 14255,
+ "slow_removed": 2301,
  "max_ms": 3000,
  "rate_mode": true,
  "rate_kbps_min": 120,
  "rate_kbps_good": 250,
  "rate_budget": 1.5,
- "rate_measured": 2831,
- "rate_skipped": 170,
+ "rate_measured": 2720,
+ "rate_skipped": 149,
  "rate_rescue": 1600,
- "rate_rescue_fixed": 76,
- "rate_cached": 3087,
+ "rate_rescue_fixed": 69,
+ "rate_cached": 3757,
  "rate_ttl": 43200.0,
- "rate_bad_removed": 26,
- "http_switched": 563,
- "low_rate_channels": 78,
+ "rate_bad_removed": 18,
+ "http_switched": 521,
+ "low_rate_channels": 996,
  "low_dropped": 0,
  "low_dropped_zero": 0,
- "final_dead": 2371,
- "final_swap": 21,
- "video_dropped": 23,
- "video_audio_lines": 32,
+ "final_dead": 1035,
+ "final_swap": 14,
+ "video_dropped": 47,
+ "video_audio_lines": 53,
  "low_dropped_slow": 0,
  "rate_keep_min": 60,
- "median_kbps": 698.6,
+ "median_kbps": 0,
  "country_min": 30,
- "small_countries": 16,
+ "small_countries": 84,
  "raw_entries": 26539,
  "excluded": 96,
  "frozen_removed": 87,
@@ -136,132 +136,16 @@
    "url": "http://120.76.248.139/live/bfgd/4200000484.m3u8"
   },
   {
+   "name": "CCTV4中文国际",
+   "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476884.m3u8$LR•IPV4•29『线路1』"
+  },
+  {
    "name": "浙江卫视",
    "url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8$3甘电FD直"
   },
   {
-   "name": "优漫卡通",
-   "url": "http://38.75.136.137:98/gslb/dsdqpub/ymkt.m3u8?auth=testpub$LR•IPV4•29『线路6』"
-  },
-  {
-   "name": "优漫卡通",
-   "url": "http://107.150.60.122/live/ymkt.m3u8$LR•IPV4•29『线路7』"
-  },
-  {
-   "name": "优漫卡通",
-   "url": "http://192.151.150.154/live/ymkt.m3u8$LR•IPV4•29『线路8』"
-  },
-  {
-   "name": "优漫卡通",
-   "url": "http://198.204.228.26/live/ymkt.m3u8$LR•IPV4•29『线路9』"
-  },
-  {
-   "name": "优漫卡通",
-   "url": "http://38.75.136.137:98/gslb/dsdqpub/ymkt.m3u8?auth=testpub"
-  },
-  {
-   "name": "优漫卡通",
-   "url": "http://107.150.60.122/live/ymkt.m3u8"
-  },
-  {
-   "name": "优漫卡通",
-   "url": "http://192.151.150.154/live/ymkt.m3u8"
-  },
-  {
-   "name": "优漫卡通",
-   "url": "http://198.204.228.26/live/ymkt.m3u8"
-  },
-  {
-   "name": "哈哈炫动",
-   "url": "http://38.75.136.137:98/gslb/dsdqpub/xdkthd.m3u8?auth=testpub$LR•IPV4•29『线路1』"
-  },
-  {
-   "name": "哈哈炫动",
-   "url": "http://38.75.136.137:98/gslb/dsdqpub/xdkthd.m3u8?auth=testpub"
-  },
-  {
-   "name": "嘉佳卡通",
-   "url": "http://38.75.136.137:98/gslb/dsdqpub/gdjjkt.m3u8?auth=testpub$LR•IPV4•29『线路6』"
-  },
-  {
-   "name": "嘉佳卡通",
-   "url": "http://107.150.60.122/live/gdjjkt.m3u8$LR•IPV4•29『线路7』"
-  },
-  {
-   "name": "嘉佳卡通",
-   "url": "http://192.151.150.154/live/gdjjkt.m3u8$LR•IPV4•29『线路8』"
-  },
-  {
-   "name": "嘉佳卡通",
-   "url": "http://198.204.228.26/live/gdjjkt.m3u8$LR•IPV4•29『线路9』"
-  },
-  {
-   "name": "嘉佳卡通",
-   "url": "http://38.75.136.137:98/gslb/dsdqpub/gdjjkt.m3u8?auth=testpub"
-  },
-  {
-   "name": "嘉佳卡通",
-   "url": "http://107.150.60.122/live/gdjjkt.m3u8"
-  },
-  {
-   "name": "嘉佳卡通",
-   "url": "http://192.151.150.154/live/gdjjkt.m3u8"
-  },
-  {
-   "name": "嘉佳卡通",
-   "url": "http://198.204.228.26/live/gdjjkt.m3u8"
-  },
-  {
-   "name": "重庆少儿",
-   "url": "http://38.75.136.137:98/gslb/dsdqpub/cqse.m3u8?auth=testpub$LR•IPV4•29『线路1』"
-  },
-  {
-   "name": "重庆少儿",
-   "url": "http://38.75.136.137:98/gslb/dsdqpub/cqse.m3u8?auth=testpub"
-  },
-  {
-   "name": "江西少儿",
-   "url": "http://107.150.60.122/live/jxtv6.m3u8$LR•IPV4•29『线路1』"
-  },
-  {
-   "name": "江西少儿",
-   "url": "http://192.151.150.154/live/jxtv6.m3u8$LR•IPV4•29『线路2』"
-  },
-  {
-   "name": "江西少儿",
-   "url": "http://198.204.228.26/live/jxtv6.m3u8$LR•IPV4•29『线路3』"
-  },
-  {
-   "name": "江西少儿",
-   "url": "http://107.150.60.122/live/jxtv6.m3u8"
-  },
-  {
-   "name": "江西少儿",
-   "url": "http://192.151.150.154/live/jxtv6.m3u8"
-  },
-  {
-   "name": "江西少儿",
-   "url": "http://198.204.228.26/live/jxtv6.m3u8"
-  },
-  {
    "name": "凤凰香港",
    "url": "https://epg.pw/stream/5f16dc7fc8aaaed3205516c63e4a8c24bca9dbba1181684244729cf574505b0e.m3u8"
-  },
-  {
-   "name": "CCTV16",
-   "url": "https://epg.pw/stream/c1beb2abcba5aef09c2f58efc3ca84b76de2c7b9cf60762b0d79772d9e70d454.m3u8"
-  },
-  {
-   "name": "CCTV发现之旅",
-   "url": "http://198.204.228.26/live/fxzl.m3u8"
-  },
-  {
-   "name": "CCTV发现之旅",
-   "url": "http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub"
-  },
-  {
-   "name": "CCTV发现之旅",
-   "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fxzl"
   },
   {
    "name": "CCTV央视台球",
@@ -272,68 +156,84 @@
    "url": "http://jsmov2.a.yximgs.com/bs3/video-hls/5203346449046555193_hlsb.m3u8"
   },
   {
-   "name": "Bloomberg Asia",
-   "url": "https://epg.pw/stream/d2edf469b9079064a283f4b0811cbf6f2597ebbb3d08dcf77036a4b5a791b7cf.m3u8"
+   "name": "DW",
+   "url": "https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV08.m3u8"
+  },
+  {
+   "name": "KPop",
+   "url": "https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV16.m3u8"
+  },
+  {
+   "name": "Taiwan Plus TV",
+   "url": "https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV78.m3u8"
   },
   {
    "name": "倩女幽魂妖魔道",
    "url": "http://jsmov2.a.yximgs.com/bs3/video-hls/5232901391302199073_hlsb.m3u8"
   },
   {
-   "name": "CETV-3",
-   "url": "http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub"
+   "name": "少年包青天第一部",
+   "url": "https://live.metshop.top/huya/11352958"
   },
   {
-   "name": "CETV-1",
-   "url": "http://38.75.136.137:98/gslb/dsdqbv/cetv1hd.m3u8?auth=test20251009"
+   "name": "CCTV-3",
+   "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476883.m3u8"
   },
   {
-   "name": "CETV-1",
-   "url": "http://173.208.212.130:8181/720p/cetv1hd.m3u8"
+   "name": "CCTV-5+",
+   "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476888.m3u8"
   },
   {
-   "name": "CETV-1",
-   "url": "http://173.208.212.130:8181/1080p/cetv1hd.m3u8"
+   "name": "CCTV-6",
+   "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476890.m3u8"
   },
   {
-   "name": "CETV-3",
-   "url": "http://198.204.228.26/live/cetv3.m3u8"
+   "name": "CCTV-8",
+   "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476892.m3u8"
   },
   {
-   "name": "CETV-3",
-   "url": "http://192.151.150.154/live/cetv3.m3u8"
+   "name": "CCTV-9",
+   "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476893.m3u8"
   },
   {
-   "name": "CETV-3",
-   "url": "http://107.150.60.122/live/cetv3.m3u8"
+   "name": "CCTV-10",
+   "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476896.m3u8"
   },
   {
-   "name": "CETV-3",
-   "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cetv3"
+   "name": "CCTV-11",
+   "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476897.m3u8"
   },
   {
-   "name": "哈哈炫动",
-   "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xdkthd"
+   "name": "CCTV-15",
+   "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476901.m3u8"
   },
   {
-   "name": "天元围棋",
-   "url": "http://198.204.228.26/live/gztywq.m3u8"
+   "name": "广西卫视",
+   "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708864.m3u8"
   },
   {
-   "name": "天元围棋",
-   "url": "http://107.150.60.122/live/gztywq.m3u8"
+   "name": "山西卫视",
+   "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708874.m3u8"
+  },
+  {
+   "name": "天津卫视",
+   "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708872.m3u8"
+  },
+  {
+   "name": "广东珠江",
+   "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476221.m3u8"
+  },
+  {
+   "name": "秦安综合",
+   "url": "http://play.kankanlive.com/live/1683944827526991.m3u8"
+  },
+  {
+   "name": "凤凰中文",
+   "url": "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476959.m3u8"
   },
   {
    "name": "水浒传",
    "url": "http://8.155.43.98:35455/huya/26355860"
-  },
-  {
-   "name": "水浒传",
-   "url": "http://222.186.39.21:35466/huya/26355860"
-  },
-  {
-   "name": "中央新影-老故事",
-   "url": "http://107.150.60.122/live/lgs.m3u8"
   },
   {
    "name": "Al Alamiya 2",
@@ -344,28 +244,32 @@
    "url": "http://49.156.33.114:5080/live/streams/elearning.playlist.m3u8"
   },
   {
-   "name": "DTV Den Bosch (1080p)",
-   "url": "https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv2&output=playlist.m3u8&protocol=https&service=wowza&type=live"
+   "name": "Seven Channel (720p) [Not 24/7]",
+   "url": "https://xykt-fix.github.io/liveh42-syhtv-mn/7Channel_HD/03.m3u8"
   },
   {
-   "name": "Eveo (720p) [Not 24/7]",
-   "url": "https://live-fi.tvkaista.net/eveo/live.m3u8?hd=true"
+   "name": "Valle Nuevo TV",
+   "url": "https://stmv6.voxtvhd.com.br/vallenuevotv/vallenuevotv/playlist.m3u8"
   },
   {
-   "name": "Kaifa TV (576p)",
-   "url": "http://82.212.74.2:8000/live/7311.m3u8"
+   "name": "Nickelodeon",
+   "url": "https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php"
   },
   {
    "name": "Star Family (1080p)",
    "url": "https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8"
   },
   {
+   "name": "Vevo R&B (1080p)",
+   "url": "https://d1hf773q57zx9s.cloudfront.net/Vevo_R_B.m3u8"
+  },
+  {
    "name": "AKC TV (1080p)",
    "url": "https://broadcast.blivenyc.com/speed/broadcast/22/desktop-playlist.m3u8"
   },
   {
-   "name": "EWTN Espana",
-   "url": "https://cdn3.wowza.com/1/SmVrQmZCUXZhVDgz/b3J3MFJv/hls/q6xkg9py/480/chunklist.m3u8"
+   "name": "Mision ELTV (720p)",
+   "url": "https://rd.tvabierta.net/live/misioneltv.m3u8"
   },
   {
    "name": "Televisión Consciente (1080p)",
@@ -378,6 +282,18 @@
   {
    "name": "Суспільне Тернопіль",
    "url": "http://cdnua05.hls.tv/647/hls/f62d71219200da4130d13b21d23fb23c/4789/stream.m3u8"
+  },
+  {
+   "name": "Location Location Location (1080p)",
+   "url": "https://d30q6vjmdwhh1y.cloudfront.net/LocationLocationLocation_GB.m3u8"
+  },
+  {
+   "name": "Ninja Warrior (1080p)",
+   "url": "https://amg00654-itv-amg00654c27-rakuten-uk-5295.playouts.now.amagi.tv/playlist.m3u8"
+  },
+  {
+   "name": "PBS Digital Studios (1080p)",
+   "url": "https://d1l4qxz5lz9v2h.cloudfront.net/10501/88886029/hls/master.m3u8?ads.xumo_channelId=88886029"
   },
   {
    "name": "Star Family (576p) [Not 24/7]",
@@ -400,10 +316,6 @@
    "url": "https://epg.pw/stream/6d7bf281e3d739806a73f5373acaa6e01988ec9739f5ac1355ce54b47a928472.m3u8"
   },
   {
-   "name": "2025年春晚 4K",
-   "url": "https://svip.high24-playback.com/20250129/17159_7bca93c4/2000k/hls/mixed.m3u8"
-  },
-  {
    "name": "人与自然",
    "url": "http://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/1425e1d505654cb48ba82b807b221193/1200.m3u8"
   },
@@ -420,20 +332,112 @@
    "url": "https://newcntv.qcloudcdn.com/asp/hls/2000/0303000a/3/default/d2454bbb542d4613a9db478dab2addfd/2000.m3u8"
   },
   {
-   "name": "内蒙古卫视",
-   "url": "https://iptv.catvod.com/live.php?id=%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86&line=2"
+   "name": "精品体育",
+   "url": "https://epg.pw/stream/f7556eccd4ae06b0c2991fdc7a4f8388496559f728cc82459a8e50346040e226.m3u8"
   },
   {
-   "name": "宁夏卫视",
-   "url": "https://iptv.catvod.com/live.php?id=%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86"
+   "name": "精品体育",
+   "url": "https://epg.pw/stream/94ed0232b61ce8d89883160a4cdfbfc8f3225cae70ef8e17d93eec249a3c8ad6.m3u8"
   },
   {
-   "name": "CETV-1",
-   "url": "http://198.204.228.26/live/cetv1hd.m3u8"
+   "name": "东南卫视",
+   "url": "https://iptv.catvod.com/live.php?id=%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86&line=1"
   },
   {
-   "name": "东森洋片",
-   "url": "https://live.catvod.com/live.php?id=ettvwestern"
+   "name": "北京卫视",
+   "url": "https://iptv.catvod.com/live.php?id=%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86"
+  },
+  {
+   "name": "吉林卫视",
+   "url": "https://iptv.catvod.com/live.php?id=%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86&line=6"
+  },
+  {
+   "name": "四川卫视",
+   "url": "https://iptv.catvod.com/live.php?id=%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86"
+  },
+  {
+   "name": "山东卫视",
+   "url": "https://iptv.catvod.com/live.php?id=%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86&line=1"
+  },
+  {
+   "name": "山西卫视",
+   "url": "https://iptv.catvod.com/live.php?id=%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86"
+  },
+  {
+   "name": "新疆卫视",
+   "url": "https://iptv.catvod.com/live.php?id=%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86&line=1"
+  },
+  {
+   "name": "新疆卫视",
+   "url": "https://iptv.catvod.com/live.php?id=%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86"
+  },
+  {
+   "name": "江苏卫视",
+   "url": "https://iptv.catvod.com/live.php?id=%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86&line=1"
+  },
+  {
+   "name": "河南卫视",
+   "url": "https://iptv.catvod.com/live.php?id=%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86&line=2"
+  },
+  {
+   "name": "浙江卫视",
+   "url": "https://iptv.catvod.com/live.php?id=%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86&line=2"
+  },
+  {
+   "name": "浙江卫视",
+   "url": "https://iptv.catvod.com/live.php?id=%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86&line=5"
+  },
+  {
+   "name": "海南卫视",
+   "url": "https://iptv.catvod.com/live.php?id=%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86"
+  },
+  {
+   "name": "贵州卫视",
+   "url": "https://iptv.catvod.com/live.php?id=%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86&line=1"
+  },
+  {
+   "name": "青海卫视",
+   "url": "https://iptv.catvod.com/live.php?id=%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86&line=1"
+  },
+  {
+   "name": "CCTV-10",
+   "url": "https://iptv.catvod.com/live.php?id=CCTV10&line=2"
+  },
+  {
+   "name": "CCTV-10",
+   "url": "https://iptv.catvod.com/live.php?id=CCTV10&line=10"
+  },
+  {
+   "name": "CCTV-11",
+   "url": "https://iptv.catvod.com/live.php?id=CCTV11&line=2"
+  },
+  {
+   "name": "CCTV-2",
+   "url": "https://iptv.catvod.com/live.php?id=CCTV2&line=5"
+  },
+  {
+   "name": "CCTV-3",
+   "url": "https://iptv.catvod.com/live.php?id=CCTV3&line=7"
+  },
+  {
+   "name": "CCTV-5",
+   "url": "https://iptv.catvod.com/live.php?id=CCTV5&line=6"
+  },
+  {
+   "name": "CCTV-7",
+   "url": "https://iptv.catvod.com/live.php?id=CCTV7&line=7"
+  },
+  {
+   "name": "CCTV-9",
+   "url": "https://iptv.catvod.com/live.php?id=CCTV9&line=3"
+  },
+  {
+   "name": "CCTV-9",
+   "url": "https://iptv.catvod.com/live.php?id=CCTV9&line=4"
+  },
+  {
+   "name": "CETV-2",
+   "url": "https://iptv.catvod.com/live.php?id=CETV2"
   },
   {
    "name": "富宁电视台",
@@ -454,68 +458,72 @@
   {
    "name": "烟台影视频道",
    "url": "http://live.yantaitv.cn/live/e9f1d9045d474c31884d13fa4ffbbd16/a4a9b3704d854756907845107cc56129-1.m3u8"
-  },
-  {
-   "name": "CETV-1",
-   "url": "http://38.75.136.137:98/gslb/dsdqpub/cetv1hd.m3u8?auth=testpub"
   }
  ],
  "deep_check": false,
- "alive": 5119,
- "alive_raw": 7386,
- "discarded": 14222,
+ "alive": 4762,
+ "alive_raw": 7150,
+ "discarded": 14458,
  "deep_rejected": 0,
- "channels": 564,
- "streams": 771,
+ "channels": 1589,
+ "streams": 1803,
  "rules": {
   "rate_rescue": 1600,
-  "rate_rescue_fixed": 76,
-  "name-group": 825,
-  "name": 71,
-  "host": 119,
-  "vod": 118,
-  "geo": 1863,
-  "renamed": 359,
-  "renamed_merged": 38
+  "rate_rescue_fixed": 69,
+  "name-group": 818,
+  "name": 72,
+  "host": 115,
+  "vod": 111,
+  "geo": 1585,
+  "renamed": 290,
+  "renamed_merged": 30
  },
  "groups": {
-  "央视": 47,
-  "卫视": 46,
-  "浙江": 72,
-  "少儿": 12,
-  "吉林": 38,
   "上海": 6,
-  "体育": 14,
-  "辽宁": 4,
-  "数字付费": 4,
-  "江苏": 33,
-  "轮播点播": 90,
-  "河南": 19,
-  "境外其他": 37,
-  "国内其他": 13,
-  "陕西": 4,
-  "海南": 3,
+  "央视": 47,
+  "吉林": 41,
+  "卫视": 46,
+  "浙江": 73,
+  "少儿": 15,
   "河北": 17,
+  "体育": 16,
+  "辽宁": 5,
+  "境外其他": 729,
+  "数字付费": 5,
+  "美国": 128,
+  "多米尼加": 32,
+  "印度": 35,
+  "江苏": 38,
+  "轮播点播": 102,
+  "河南": 17,
+  "国内其他": 15,
+  "俄罗斯": 38,
+  "陕西": 5,
+  "海南": 5,
   "广东": 10,
+  "山东": 8,
   "湖北": 7,
-  "广西": 3,
+  "甘肃": 4,
+  "黑龙江": 6,
+  "香港": 8,
+  "安徽": 5,
+  "广西": 5,
+  "意大利": 42,
   "福建": 5,
+  "贵州": 1,
   "内蒙古": 6,
   "云南": 5,
-  "黑龙江": 3,
-  "四川": 21,
-  "新疆": 8,
+  "全国频道": 2,
+  "四川": 25,
   "北京": 1,
-  "山东": 6,
-  "台湾": 3,
-  "香港": 8,
-  "湖南": 2,
-  "重庆": 4,
-  "安徽": 3,
-  "山西": 6,
-  "天津": 1,
-  "西藏": 2,
-  "全国频道": 1
+  "台湾": 5,
+  "新疆": 8,
+  "湖南": 4,
+  "重庆": 5,
+  "其他": 1,
+  "山西": 7,
+  "天津": 2,
+  "西藏": 2
  },
- "median_ms": 313
+ "median_ms": 1894
 }
