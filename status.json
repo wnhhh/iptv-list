@@ -1,81 +1,81 @@
 {
- "updated": "2026-12-25 01:07:10",
- "duration_s": 426.4,
+ "updated": "2026-12-25 02:08:06",
+ "duration_s": 470.2,
  "sources": {
   "手动补充": {
    "entries": 12,
-   "alive": 5,
-   "median_ms": 127
+   "alive": 7,
+   "median_ms": 156
   },
   "vbskycn/iptv": {
    "entries": 431,
-   "alive": 120,
-   "median_ms": 131
+   "alive": 126,
+   "median_ms": 142
   },
   "yanghanhanyingshi/iptv": {
    "entries": 972,
-   "alive": 51,
-   "median_ms": 241
+   "alive": 47,
+   "median_ms": 311
   },
   "best-fan/iptv-sources": {
    "entries": 382,
-   "alive": 6,
-   "median_ms": 353
+   "alive": 8,
+   "median_ms": 113
   },
   "zwc456baby/iptv_alive": {
    "entries": 30,
    "alive": 4,
-   "median_ms": 140
+   "median_ms": 106
   },
   "Supprise0901/TVBox_live": {
    "entries": 709,
    "alive": 86,
-   "median_ms": 562
+   "median_ms": 391
   },
   "zilong7728/Collect-IPTV": {
    "entries": 551,
-   "alive": 12,
-   "median_ms": 262
+   "alive": 11,
+   "median_ms": 213
   },
   "iptv-org/cn": {
    "entries": 522,
-   "alive": 33,
-   "median_ms": 533
+   "alive": 29,
+   "median_ms": 329
   },
   "mavin521/syiptv": {
    "entries": 277,
-   "alive": 30,
-   "median_ms": 2536
+   "alive": 32,
+   "median_ms": 2187
   },
   "hdangezz/iptv-api": {
    "entries": 597,
-   "alive": 72,
-   "median_ms": 210
+   "alive": 77,
+   "median_ms": 269
   },
   "zwssina/yunduanyuan": {
    "entries": 574,
-   "alive": 11,
-   "median_ms": 366
+   "alive": 12,
+   "median_ms": 460
   },
   "simon-lzw/iptv-scraper": {
    "entries": 16970,
-   "alive": 707,
-   "median_ms": 2391
+   "alive": 702,
+   "median_ms": 2458
   },
   "suxuang/myIPTV": {
    "entries": 1172,
-   "alive": 22,
-   "median_ms": 587
+   "alive": 16,
+   "median_ms": 469
   },
   "hujingguang/ChinaIPTV": {
    "entries": 405,
-   "alive": 14,
-   "median_ms": 346
+   "alive": 18,
+   "median_ms": 575
   },
   "Guovin/iptv-api": {
    "entries": 1561,
    "alive": 14,
-   "median_ms": 353
+   "median_ms": 654
   },
   "tvhub/local": {
    "entries": 82,
@@ -84,37 +84,37 @@
   }
  },
  "failed_sources": [],
- "tested": 3513,
- "dead_skipped": 16968,
- "slow_removed": 642,
+ "tested": 3783,
+ "dead_skipped": 16698,
+ "slow_removed": 645,
  "max_ms": 3000,
  "rate_mode": true,
  "rate_kbps_min": 120,
  "rate_kbps_good": 250,
  "rate_budget": 1.5,
- "rate_measured": 1532,
- "rate_skipped": 0,
+ "rate_measured": 1581,
+ "rate_skipped": 24,
  "rate_rescue": 1000,
- "rate_rescue_fixed": 24,
- "rate_cached": 1903,
+ "rate_rescue_fixed": 34,
+ "rate_cached": 1645,
  "rate_ttl": 43200.0,
- "rate_bad_removed": 17,
- "http_switched": 271,
- "low_rate_channels": 684,
+ "rate_bad_removed": 12,
+ "http_switched": 328,
+ "low_rate_channels": 687,
  "low_dropped": 0,
  "low_dropped_zero": 0,
- "final_dead": 153,
- "final_swap": 28,
- "video_dropped": 35,
- "video_audio_lines": 40,
+ "final_dead": 215,
+ "final_swap": 32,
+ "video_dropped": 60,
+ "video_audio_lines": 66,
  "low_dropped_slow": 0,
  "rate_keep_min": 60,
  "median_kbps": 0,
  "country_min": 30,
- "small_countries": 85,
+ "small_countries": 80,
  "raw_entries": 25343,
  "excluded": 96,
- "frozen_removed": 115,
+ "frozen_removed": 116,
  "frozen_urls": [
   {
    "name": "浙江数码时代",
@@ -417,6 +417,10 @@
    "url": "https://p2.bdstatic.com/rtmp.liveshow.lss-user.baidubce.com/live/stream_bduid_6488563992_8982723413/merged_1707497046297_88536_25144_41936.m3u8"
   },
   {
+   "name": "安多卫视",
+   "url": "http://play.kankanlive.com/live/1711956137852982.m3u8"
+  },
+  {
    "name": "龙门飞甲",
    "url": "http://jsmov2.a.yximgs.com/bs3/video-hls/5203346449046555193_hlsb.m3u8"
   },
@@ -431,6 +435,10 @@
   {
    "name": "Xinjiang TV 3",
    "url": "http://218.84.35.38:3000/m3u8/live/tctv-2/index.m3u8"
+  },
+  {
+   "name": "Xinjiang TV 3",
+   "url": "https://st-video.xjmty.com/fs/livedit/e55abfa37af26e19/8ce9971c2177b3dd.m3u8"
   },
   {
    "name": "Zhejiang TV International",
@@ -473,20 +481,16 @@
    "url": "http://play.kankanlive.com/live/1656487214793905.m3u8"
   },
   {
-   "name": "秦安综合",
-   "url": "http://play.kankanlive.com/live/1683944827526991.m3u8"
-  },
-  {
-   "name": "水浒传",
-   "url": "http://8.155.43.98:35455/huya/26355860"
-  },
-  {
    "name": "Al Alamiya 2",
    "url": "http://82.212.74.98:8000/live/7815.m3u8"
   },
   {
    "name": "One TV E-School Cambodia (1080p)",
    "url": "http://49.156.33.114:5080/live/streams/elearning.playlist.m3u8"
+  },
+  {
+   "name": "Eveo (720p) [Not 24/7]",
+   "url": "https://live-fi.tvkaista.net/eveo/live.m3u8?hd=true"
   },
   {
    "name": "Alerth Alnabawi Channel (576p)",
@@ -499,10 +503,6 @@
   {
    "name": "ICTV2",
    "url": "http://cdnua05.hls.tv/919/hls/8743361621b245838bee193c9ec28322/4835/stream.m3u8"
-  },
-  {
-   "name": "XSport Ⓢ",
-   "url": "http://cdnua05.hls.tv/946/hls/8743361621b245838bee193c9ec28322/3999/stream.m3u8"
   },
   {
    "name": "Суспільне Дніпро",
@@ -518,65 +518,67 @@
   }
  ],
  "deep_check": false,
- "alive": 2184,
- "alive_raw": 2941,
- "discarded": 17540,
+ "alive": 2282,
+ "alive_raw": 3043,
+ "discarded": 17438,
  "deep_rejected": 0,
- "channels": 1138,
- "streams": 1271,
+ "channels": 1133,
+ "streams": 1272,
  "rules": {
   "rate_rescue": 1000,
-  "rate_rescue_fixed": 24,
-  "name-group": 485,
-  "host": 92,
-  "name": 55,
-  "geo": 682,
+  "rate_rescue_fixed": 34,
+  "name-group": 514,
+  "host": 87,
+  "name": 57,
+  "geo": 749,
   "vod": 24,
   "renamed": 151,
-  "renamed_merged": 12
+  "renamed_merged": 23
  },
  "groups": {
-  "央视": 40,
-  "上海": 3,
-  "河北": 14,
-  "少儿": 14,
-  "湖南": 12,
-  "吉林": 36,
   "卫视": 42,
-  "辽宁": 9,
-  "江苏": 40,
-  "美国": 93,
-  "浙江": 42,
-  "境外其他": 534,
+  "少儿": 12,
+  "央视": 41,
+  "吉林": 37,
+  "体育": 14,
+  "浙江": 43,
+  "美国": 85,
+  "河北": 12,
+  "境外其他": 492,
+  "辽宁": 5,
+  "内蒙古": 3,
+  "印度": 54,
+  "国内其他": 13,
+  "意大利": 37,
+  "江苏": 37,
+  "安徽": 5,
+  "黑龙江": 7,
+  "广西": 4,
+  "湖北": 7,
+  "数字付费": 7,
   "香港": 11,
-  "国内其他": 9,
-  "俄罗斯": 51,
-  "内蒙古": 6,
-  "意大利": 31,
-  "安徽": 7,
-  "新疆": 9,
-  "广东": 9,
+  "台湾": 5,
+  "福建": 4,
+  "新疆": 6,
+  "轮播点播": 22,
+  "贵州": 1,
   "全国频道": 1,
-  "黑龙江": 8,
-  "北京": 1,
-  "广西": 3,
-  "湖北": 2,
+  "山西": 10,
   "青海": 2,
-  "福建": 5,
-  "河南": 11,
-  "轮播点播": 23,
-  "体育": 11,
-  "数字付费": 6,
+  "俄罗斯": 40,
+  "湖南": 11,
+  "北京": 2,
+  "河南": 10,
   "天津": 1,
-  "山东": 6,
-  "台湾": 7,
+  "山东": 7,
+  "广东": 11,
   "重庆": 4,
-  "四川": 17,
-  "甘肃": 3,
+  "四川": 16,
   "陕西": 4,
   "海南": 4,
-  "山西": 6,
-  "云南": 1
+  "上海": 2,
+  "云南": 1,
+  "西藏": 1
  },
- "median_ms": 1275
+ "median_ms": 1228
 }
