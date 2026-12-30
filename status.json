@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-30 16:36:14",
- "duration_s": 361.2,
+ "updated": "2026-12-30 17:35:19",
+ "duration_s": 310.5,
  "sources": {
   "手动补充": {
    "entries": 12,
-   "alive": 4,
-   "median_ms": 115
+   "alive": 6,
+   "median_ms": 111
   },
   "vbskycn/iptv": {
    "entries": 401,
-   "alive": 129,
-   "median_ms": 170
+   "alive": 141,
+   "median_ms": 176
   },
   "yanghanhanyingshi/iptv": {
    "entries": 2344,
-   "alive": 51,
-   "median_ms": 231
+   "alive": 47,
+   "median_ms": 258
   },
   "best-fan/iptv-sources": {
    "entries": 378,
-   "alive": 6,
-   "median_ms": 190
+   "alive": 9,
+   "median_ms": 206
   },
   "zwc456baby/iptv_alive": {
    "entries": 1,
@@ -29,53 +29,53 @@
   },
   "Supprise0901/TVBox_live": {
    "entries": 708,
-   "alive": 88,
-   "median_ms": 544
+   "alive": 77,
+   "median_ms": 412
   },
   "zilong7728/Collect-IPTV": {
    "entries": 544,
    "alive": 2,
-   "median_ms": 575
+   "median_ms": 727
   },
   "iptv-org/cn": {
    "entries": 522,
-   "alive": 32,
-   "median_ms": 983
+   "alive": 35,
+   "median_ms": 497
   },
   "mavin521/syiptv": {
    "entries": 256,
-   "alive": 38,
-   "median_ms": 1847
+   "alive": 31,
+   "median_ms": 1380
   },
   "hdangezz/iptv-api": {
    "entries": 612,
-   "alive": 81,
-   "median_ms": 320
+   "alive": 76,
+   "median_ms": 265
   },
   "zwssina/yunduanyuan": {
    "entries": 574,
    "alive": 7,
-   "median_ms": 189
+   "median_ms": 222
   },
   "simon-lzw/iptv-scraper": {
    "entries": 16970,
-   "alive": 389,
-   "median_ms": 2292
+   "alive": 516,
+   "median_ms": 2109
   },
   "suxuang/myIPTV": {
    "entries": 1172,
    "alive": 20,
-   "median_ms": 479
+   "median_ms": 252
   },
   "hujingguang/ChinaIPTV": {
    "entries": 405,
-   "alive": 19,
-   "median_ms": 408
+   "alive": 27,
+   "median_ms": 483
   },
   "Guovin/iptv-api": {
    "entries": 1561,
-   "alive": 17,
-   "median_ms": 791
+   "alive": 14,
+   "median_ms": 677
   },
   "tvhub/local": {
    "entries": 82,
@@ -84,34 +84,34 @@
   }
  },
  "failed_sources": [],
- "tested": 3950,
- "dead_skipped": 17715,
- "slow_removed": 500,
+ "tested": 3998,
+ "dead_skipped": 17667,
+ "slow_removed": 457,
  "max_ms": 3000,
  "rate_mode": true,
  "rate_kbps_min": 120,
  "rate_kbps_good": 250,
  "rate_budget": 1.5,
- "rate_measured": 1427,
+ "rate_measured": 1332,
  "rate_skipped": 0,
  "rate_rescue": 1000,
- "rate_rescue_fixed": 28,
- "rate_cached": 1640,
+ "rate_rescue_fixed": 45,
+ "rate_cached": 1569,
  "rate_ttl": 43200.0,
- "rate_bad_removed": 7,
- "http_switched": 182,
- "low_rate_channels": 472,
+ "rate_bad_removed": 9,
+ "http_switched": 166,
+ "low_rate_channels": 616,
  "low_dropped": 0,
  "low_dropped_zero": 0,
- "final_dead": 385,
- "final_swap": 27,
- "video_dropped": 29,
- "video_audio_lines": 33,
+ "final_dead": 136,
+ "final_swap": 22,
+ "video_dropped": 34,
+ "video_audio_lines": 39,
  "low_dropped_slow": 0,
  "rate_keep_min": 60,
- "median_kbps": 61.1,
+ "median_kbps": 0,
  "country_min": 30,
- "small_countries": 69,
+ "small_countries": 76,
  "raw_entries": 26638,
  "excluded": 96,
  "frozen_removed": 48,
@@ -165,10 +165,6 @@
    "url": "http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8"
   },
   {
-   "name": "名山综合",
-   "url": "https://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8"
-  },
-  {
    "name": "嵊泗综合",
    "url": "http://l.cztvcloud.com/channels/lantian/SXshengsi1/720p.m3u8"
   },
@@ -215,10 +211,6 @@
   {
    "name": "之江纪录",
    "url": "https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8"
-  },
-  {
-   "name": "CCTV1综合",
-   "url": "http://120.76.248.139/live/bfgd/4200000484.m3u8"
   },
   {
    "name": "CCTV4中文国际",
@@ -305,71 +297,79 @@
    "url": "https://latamvdo.com:3626/hybrid/play.m3u8"
   },
   {
+   "name": "TBN Baltia",
+   "url": "http://dc.tbnbaltia.eu:8088/dvr/rewind-21600.m3u8"
+  },
+  {
+   "name": "Sleutelstad TV (720p)",
+   "url": "https://video-eu1.streamerr.co/hls/s7fdeb27a49/live.m3u8"
+  },
+  {
    "name": "汶川新闻综合",
    "url": "http://live.iwcmt.cn:90/live/zhxw.m3u8"
   }
  ],
  "deep_check": false,
- "alive": 2837,
- "alive_raw": 3385,
- "discarded": 18280,
+ "alive": 2633,
+ "alive_raw": 3138,
+ "discarded": 18527,
  "deep_rejected": 0,
- "channels": 836,
- "streams": 945,
+ "channels": 964,
+ "streams": 1083,
  "rules": {
   "rate_rescue": 1000,
-  "rate_rescue_fixed": 28,
-  "name-group": 438,
-  "host": 106,
-  "name": 54,
-  "vod": 33,
-  "geo": 630,
-  "renamed": 135,
+  "rate_rescue_fixed": 45,
+  "name-group": 407,
+  "host": 101,
+  "name": 57,
+  "vod": 30,
+  "geo": 550,
+  "renamed": 116,
   "renamed_merged": 11
  },
  "groups": {
-  "浙江": 59,
   "央视": 38,
-  "卫视": 42,
-  "河南": 13,
-  "辽宁": 7,
+  "浙江": 59,
+  "吉林": 34,
+  "卫视": 41,
+  "美国": 59,
+  "河北": 14,
+  "境外其他": 398,
   "体育": 16,
-  "吉林": 35,
-  "美国": 50,
-  "少儿": 12,
-  "境外其他": 312,
-  "黑龙江": 4,
-  "河北": 9,
-  "轮播点播": 31,
-  "新疆": 4,
-  "国内其他": 16,
-  "安徽": 8,
-  "广东": 11,
-  "福建": 6,
-  "广西": 4,
+  "黑龙江": 9,
+  "少儿": 14,
+  "辽宁": 5,
+  "福建": 7,
+  "安徽": 5,
+  "江苏": 36,
+  "国内其他": 12,
+  "广西": 5,
+  "全国频道": 2,
+  "山西": 7,
+  "湖北": 7,
   "内蒙古": 5,
-  "数字付费": 8,
-  "湖北": 3,
   "青海": 2,
+  "新疆": 5,
   "贵州": 2,
-  "江苏": 35,
-  "北京": 1,
-  "上海": 6,
+  "轮播点播": 29,
   "山东": 15,
-  "俄罗斯": 35,
-  "台湾": 5,
-  "陕西": 4,
-  "山西": 5,
-  "湖南": 3,
-  "海南": 5,
-  "重庆": 2,
-  "四川": 12,
-  "香港": 6,
+  "上海": 6,
+  "俄罗斯": 59,
+  "北京": 1,
+  "广东": 8,
+  "河南": 10,
+  "台湾": 3,
+  "湖南": 5,
+  "重庆": 5,
+  "四川": 17,
+  "陕西": 5,
+  "海南": 4,
+  "数字付费": 4,
+  "香港": 7,
   "天津": 1,
   "云南": 1,
   "西藏": 1,
-  "甘肃": 1,
-  "全国频道": 1
+  "甘肃": 1
  },
- "median_ms": 1015
+ "median_ms": 803
 }
